@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, Menu, X, Terminal, Server, Cloud, ShieldCheck, Activity, Workflow, Database, Cpu, ExternalLink } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, Menu, X, Terminal, Server, Cloud, ShieldCheck, Activity, Workflow, Database, Cpu, ExternalLink, Phone } from 'lucide-react';
 import './style.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -148,8 +148,8 @@ function App() {
         <section className="contact section-pad" id="contact">
           <div className="container">
             <div className="section-kicker reveal"><span>06 / CONTACT</span><span>HAVE A ROLE OR PROJECT IN MIND?</span></div>
-            <div className="contact-main reveal"><p className="contact-overline">LET'S BUILD SOMETHING RELIABLE</p><h2>Have a challenge?<br/><span>Let's talk.</span></h2><a className="contact-email" href="mailto:muhammadali2002kwl@gmail.com">muhammadali2002kwl@gmail.com <ArrowUpRight size={20} /></a></div>
-            <div className="contact-bottom"><span>LAHORE, PAKISTAN</span><div className="social-links"><a href="https://www.linkedin.com/in/mralinadeem2000" target="_blank" rel="noreferrer"><Linkedin size={16}/> LINKEDIN <ExternalLink size={12}/></a><a href="https://github.com/EngineerMuhammadAli977" target="_blank" rel="noreferrer"><Github size={16}/> GITHUB <ExternalLink size={12}/></a><a href="mailto:muhammadali2002kwl@gmail.com"><Mail size={16}/> EMAIL <ExternalLink size={12}/></a></div></div>
+            <div className="contact-main reveal"><p className="contact-overline">LET'S BUILD SOMETHING RELIABLE</p><h2>Have a challenge?<br/><span>Let's talk.</span></h2><div className="contact-links"><a className="contact-email" href="mailto:muhammadali2002kwl@gmail.com">muhammadali2002kwl@gmail.com <ArrowUpRight size={20} /></a><a className="contact-email" href="tel:+923107890700">0310 7890700 <ArrowUpRight size={20} /></a></div></div>
+            <div className="contact-bottom"><span>LAHORE, PAKISTAN</span><div className="social-links"><a href="https://www.linkedin.com/in/mralinadeem2000" target="_blank" rel="noreferrer"><Linkedin size={16}/> LINKEDIN <ExternalLink size={12}/></a><a href="https://github.com/EngineerMuhammadAli977" target="_blank" rel="noreferrer"><Github size={16}/> GITHUB <ExternalLink size={12}/></a><a href="mailto:muhammadali2002kwl@gmail.com"><Mail size={16}/> EMAIL <ExternalLink size={12}/></a><a href="tel:+923107890700"><Phone size={16}/> PHONE <ExternalLink size={12}/></a></div></div>
           </div>
         </section>
       </main>
